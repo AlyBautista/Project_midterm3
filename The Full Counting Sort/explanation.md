@@ -1,0 +1,1 @@
+I group string values into buckets based on their numeric keys. For the first half of the input, I replace values with "-", and for the second half I keep the actual values. Finally, I flatten all buckets into a single space-separated string.

@@ -1,0 +1,1 @@
+The function compares characters from the left and right ends of the string, moving toward the center. For each pair, it adds the difference in their ASCII values to the operations counter. This represents the number of steps needed to make the string a palindrome. Finally, it returns the total operations.

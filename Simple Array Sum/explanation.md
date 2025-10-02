@@ -1,0 +1,1 @@
+I start with a sum set to 0. Then I go through each number in the array and add it to the sum. After the loop, I return the total sum.

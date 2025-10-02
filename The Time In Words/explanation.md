@@ -1,0 +1,1 @@
+The function converts a given time in hours (h) and minutes (m) into words. It handles special cases like o' clock, quarter past, half past, and quarter to. For other times, it uses a list of number words to build phrases like "five minutes past six" or "twenty minutes to seven".

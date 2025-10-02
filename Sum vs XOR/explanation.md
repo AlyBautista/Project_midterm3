@@ -1,0 +1,1 @@
+I count how many zero bits are in the binary form of n, then return 2 raised to that count, except when n is 0, where I return 1.

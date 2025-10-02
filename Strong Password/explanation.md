@@ -1,0 +1,1 @@
+The function checks if the password contains at least one digit, one lowercase letter, one uppercase letter, and one special character. For each missing category, it increments a counter. Then it ensures the password length is at least 6 by taking the maximum of missing categories and 6 - n. Finally, it returns how many characters must be added to make the password strong.

@@ -1,0 +1,1 @@
+I loop from 1 up to n. For each step, I create spaces followed by hash symbols. The number of spaces decreases while the number of hashes increases. Finally, I print each line to form a right-aligned staircase.

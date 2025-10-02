@@ -1,0 +1,1 @@
+The stringConstruction function calculates the minimum cost to build a string if adding a new character costs 1 and repeating characters cost 0. It adds all unique characters of the string to a set, then returns the size of the set, which represents the number of distinct characters.

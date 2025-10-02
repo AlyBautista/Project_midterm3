@@ -1,0 +1,1 @@
+I use a stack to remove pairs of matching letters, and return the reduced string or "Empty String" if nothing is left.

@@ -1,0 +1,1 @@
+I take the last two characters of the string to check if it’s AM or PM. Then I extract the hours and the minutes with seconds. If it’s AM and the hour is 12, you change it to 00, otherwise keep it the same in two digits. If it’s PM and not 12, I add 12 to the hour. Finally, I return the converted hours together with the minutes and seconds.

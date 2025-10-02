@@ -1,0 +1,1 @@
+The function simulates the ad-sharing process for n days. Each day, half of the shared ads are liked, and those likes are added to a cumulative counter. Then, each like results in 3 new shares for the next day. Finally, the function returns the total cumulative likes after n days.

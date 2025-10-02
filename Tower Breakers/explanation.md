@@ -1,0 +1,1 @@
+I check the rules of the Tower Breakers game. If each tower’s height is 1, player two always wins. If there’s an even number of towers, player two also wins. Otherwise, player one wins.
